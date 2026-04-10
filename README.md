@@ -69,17 +69,27 @@ Cada serviço estará disponível em portas diferentes, por exemplo:
 
 🔄 Como Funciona o Padrão Saga Orquestrado
 
--- Cliente
+- Cliente
+   
    ↓
--- Orquestrador (Saga Manager)
+
+- Orquestrador (Saga Manager)
+
    ↓
--- Serviço A → OK
+   
+- Serviço A → OK
+
    ↓
--- Serviço B → FALHA
+   
+- Serviço B → FALHA
+
    ↓
--- Orquestrador executa compensação
+   
+- Orquestrador executa compensação
+
    ↓
--- Serviço A (rollback)
+   
+- Serviço A (rollback)
 
 ---
 
